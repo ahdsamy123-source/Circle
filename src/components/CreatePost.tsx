@@ -43,16 +43,9 @@ export default function CreatePost() {
     setError("");
 
     try {
-      const formData = new FormData();
+     
 
-      formData.append("body", body.trim());
-
-      if (image) {
-        formData.append("image", image);
-      }
-
-      await postServices.createPost(formData);
-
+await postServices.createPost(body.trim(), image);
       navigate("/");
     } catch {
       setError("Failed to create post. Please try again.");

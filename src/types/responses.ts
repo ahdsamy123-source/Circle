@@ -1,4 +1,5 @@
-import { createPost } from '../interfaces/createPost';
+
+import type { CreatePost } from "../interfaces/createPost";
 import type { Comment } from "../interfaces/comment";
 import type { Post } from "../interfaces/Post";
 import type { CommentsPagination, Pagination } from "./Pagination";
@@ -12,32 +13,31 @@ export type PostsResponse = {
   meta: {
     pagination: Pagination;
   };
-}
+};
 
-
-export type singlePostResponse ={
-  success:boolean;
-  message:string;
+export type singlePostResponse = {
+  success: boolean;
+  message: string;
   data: {
-    post :Post;
-  }
-}
+    post: Post;
+  };
+};
 
-export type CommentsResponse ={
-  success:boolean;
-  message:string;
-  data:{
+export type CommentsResponse = {
+  success: boolean;
+  message: string;
+  data: {
     comments: Comment[];
   };
-  meta:{
-    Pagination:CommentsPagination;
+  meta: {
+    Pagination: CommentsPagination;
   };
-}
+};
 
-export type CreatePostResponse ={
-  success:boolean;
-  message:string;
+export type CreatePostResponse = {
+  success: boolean;
+  message: string;
   data: {
-    post :createPost;
-  }
-}
+    post: CreatePost;
+  };
+};

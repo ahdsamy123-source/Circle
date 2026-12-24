@@ -102,12 +102,10 @@ export default function PostDetails() {
   };
 
   return (
-    <div className="w-full max-w-[600px] mx-auto flex flex-col gap-4 py-4">
+    <div className="w-full [max-w-[600px] mx-auto flex flex-col gap-4 py-4">
 
       {/* Post */}
-      {post && <PostCard comment={comments} post={post} />}
-
-      {/* Create Comment */}
+{post && <PostCard post={post} />}      {/* Create Comment */}
       <div className="flex items-center gap-2">
         <Avatar
           src={user?.photo}
@@ -239,7 +237,7 @@ export default function PostDetails() {
                       variant="bordered"
                     />
                   ) : (
-                    <p className="text-sm text-gray-700 break-words whitespace-pre-wrap">
+                    <p className="text-sm text-gray-700 [break-words] whitespace-pre-wrap">
                       {item.content}
                     </p>
                   )}

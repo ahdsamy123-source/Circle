@@ -5,7 +5,7 @@ export default function AuthLayout() {
   return (
     <div className="min-h-screen bg-[#09090b] text-white p-4 md:p-8 flex items-center justify-center">
 
-      <div className="w-full max-w-[1250px] min-h-[750px] grid md:grid-cols-[0.9fr_1.1fr] bg-[#111114] border border-white/10 rounded-3xl overflow-hidden shadow-2xl">
+      <div className="w-full [max-w-[1250px] [min-h-[750px] grid md:grid-cols-[0.9fr_1.1fr] bg-[#111114] border border-white/10 rounded-3xl overflow-hidden shadow-2xl">
 
         {/* Left Side */}
         <div className="relative flex flex-col justify-between p-8 md:p-12 lg:p-16 bg-[#15151b] border-b md:border-b-0 md:border-r border-white/10">
